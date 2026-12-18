@@ -18,4 +18,14 @@ Products:
 - `MentaMediationGlobal`
 - `MentaBaseGlobal`
 
-Binary XCFrameworks are hosted on Aliyun OSS; `VlionGlobal.bundle` is shipped as a source resource target.
+## Import (ObjC)
+
+```objc
+#import <MentaMediationGlobal/MentaMediationGlobal-umbrella.h>
+#import <MentaBaseGlobal/MentaAdSDK.h>
+#import <MentaVlionGlobal/VlionAdSplash.h>
+```
+
+> CocoaPods 里可用的 `#import <MentaAdSDK.h>`（无模块前缀）在 SPM 下不可用，请写成 `#import <MentaBaseGlobal/MentaAdSDK.h>`。
+
+Binary XCFrameworks are **dynamic** and hosted on Aliyun OSS; `VlionGlobal.bundle` is shipped as a source resource target.
