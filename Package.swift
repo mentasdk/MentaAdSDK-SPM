@@ -46,22 +46,22 @@ let package = Package(
         .binaryTarget(
             name: "MentaBaseGlobal",
             url: "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/SPM/MentaBaseGlobal/1.0.39/MentaBaseGlobal-1.0.39.zip",
-            checksum: "ec018e20a8d33667a3c9b00898a2c6a234fe7ab34ebbce21823f822efe94cfe2"
+            checksum: "d03504c7955d62827a714b352528254147ec214493c45c1829c256b2e0be60f3"
         ),
         .binaryTarget(
             name: "MentaMediationGlobal",
             url: "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/SPM/MentaMediationGlobal/1.0.39/MentaMediationGlobal-1.0.39.zip",
-            checksum: "8f81b470a06be25aaa74cef9045f2264abb8299c320a3b643be069261edf0180"
+            checksum: "1bb83ee013aa486a859105f6fce4c0765afaf2c286361a0d86b1b59b1a787cd7"
         ),
         .binaryTarget(
             name: "MentaVlionGlobal",
             url: "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/SPM/MentaVlionGlobal/1.0.39/MentaVlionGlobal-1.0.39.zip",
-            checksum: "b06550d164ffd40282be2aa25ee37b95b06068c755cca1f48c27634307b9fd95"
+            checksum: "96fee5f0f2894b7e92997b9b1b30129808047b997510fb0c2616a3eaaa551693"
         ),
         .binaryTarget(
             name: "MentaVlionGlobalAdapter",
             url: "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/SPM/MentaVlionGlobalAdapter/1.0.39/MentaVlionGlobalAdapter-1.0.39.zip",
-            checksum: "0ed3cf46c19debd33e6a4c732e3efc317578d687222badcbc80a6d0944cbbf28"
+            checksum: "3eeab71d196ce4cc0064e7d99327e43ed7979c50cf93fcaf8c647472e5803187"
         ),
         .target(
             name: "MentaVlionGlobalResources",
